@@ -1,0 +1,14 @@
+# dados pessoais e chaves
+.env
+credentials.json
+google_token.json
+client_secret*.json
+mcp_config.json
+*.txt
+!requirements.txt
+
+# arquivos gerados
+venv/
+.venv/
+__pycache__/
+.DS_Store
